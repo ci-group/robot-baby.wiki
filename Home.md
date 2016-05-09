@@ -42,6 +42,8 @@ through the command `raspi-config` do the following operations
  - memory split → 32MB for the graphic card (the minimum to boot)
  - enable i2c
 
+Remeber to reboot after finishing with `raspi-config`
+
 ## Install dependencies
 
 ### Packaged
