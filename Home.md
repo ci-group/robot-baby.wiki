@@ -54,6 +54,7 @@ With apt-get install add this packages:
 - i2c-tools
 - python3-smbus
 - python3-rpi.gpio
+- python3-numpy
 
 ### Non Packaged
 
