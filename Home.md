@@ -28,6 +28,11 @@ network={
 }
 ```
 and modify `/etc/hostname` so that you can quickly recognize the robot after login
+### update
+Make sure that your system is up to date
+```
+$ apt-get update && apt-get upgrade
+```
 
 ### raspi-config
 through the command `raspi-config` do the following operations
@@ -39,7 +44,7 @@ through the command `raspi-config` do the following operations
 
 ## Install dependencies
 
-Do first and `apt-get update && apt-get upgrade`. Then with apt-get install add this packages:
+With apt-get install add this packages:
 - git
 - python3
 
