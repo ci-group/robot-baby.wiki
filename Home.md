@@ -4,7 +4,7 @@ Welcome to the robot-baby wiki!
 
 ## Setup raspian
 
-- format sd-card with latest version of raspian (jessie as I write this)
+- format sd-card with latest version of raspian-lite (jessie as I write this)
 - modify `/etc/network/interfaces` to
 ```
 auto lo
