@@ -44,9 +44,13 @@ through the command `raspi-config` do the following operations
 
 ## Install dependencies
 
+### Packaged
+
 With apt-get install add this packages:
 - git
 - python3
+
+### Non Packaged
 
 Install non packaged dependencies (this can take several minutes):
 ```
