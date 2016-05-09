@@ -56,7 +56,16 @@ $ cd PIGPIO
 $ make
 $ sudo make install
 ```
+Once installed, you can run `sudo ./x_pigpio` to test if every works as supposed to.
 
+Now modify the file `/etc/rc.local` to have the pigpiod run on startup. Add this line to the file:
+```
+/usr/local/bin/pigpiod &
+```
+If you have problems with the pigpiod, try this parameter instead
+```
+/usr/local/bin/pigpiod -a1 &
+```
 
 
 ## Download and install roboy-baby software
