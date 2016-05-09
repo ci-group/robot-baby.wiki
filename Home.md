@@ -55,8 +55,12 @@ With apt-get install add this packages:
 - python3-smbus
 - python3-rpi.gpio
 - python3-numpy
+- python3-scipy
+- python3-pip
 
 ### Non Packaged
+
+#### pigpio
 
 Install non packaged dependencies (this can take several minutes):
 ```
@@ -81,3 +85,9 @@ If you have problems with the pigpiod, try this parameter instead
 ## Download and install roboy-baby software
 
 `$ git clone https://github.com/ci-group/robot-baby.git`
+
+### Mating module
+```
+$ cd ~/robot-baby/Mating
+$ sudo pip3 install -e .
+```
