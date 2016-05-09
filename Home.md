@@ -33,4 +33,9 @@ and modify `/etc/hostname` so that you can quickly recognize the robot after log
 
 Do first and `apt-get update && apt-get upgrade`. Then with apt-get install add this packages:
 - git
-- 
+- ...
+
+
+## Download and install roboy-baby software
+
+`$ git clone https://github.com/ci-group/robot-baby.git`
