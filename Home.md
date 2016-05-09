@@ -53,6 +53,7 @@ With apt-get install add this packages:
 - python3
 - i2c-tools
 - python3-smbus
+- python3-rpi.gpio
 
 ### Non Packaged
 
