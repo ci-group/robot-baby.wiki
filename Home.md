@@ -51,6 +51,8 @@ Remeber to reboot after finishing with `raspi-config`
 With apt-get install add this packages:
 - git
 - python3
+- i2c-tools
+- python3-smbus
 
 ### Non Packaged
 
