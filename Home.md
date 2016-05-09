@@ -29,11 +29,29 @@ network={
 ```
 and modify `/etc/hostname` so that you can quickly recognize the robot after login
 
+### raspi-config
+through the command `raspi-config` do the following operations
+- expand filesystem
+- enable camera
+- advanced options
+ - memory split → 32MB for the graphic card (the minimum to boot)
+ - enable i2c
+
 ## Install dependencies
 
 Do first and `apt-get update && apt-get upgrade`. Then with apt-get install add this packages:
 - git
-- ...
+- python3
+
+Install non packaged dependencies (this can take several minutes):
+```
+$ wget abyz.co.uk/rpi/pigpio/pigpio.tar
+$ tar xf pigpio.tar
+$ cd PIGPIO
+$ make
+$ sudo make install
+```
+
 
 
 ## Download and install roboy-baby software
